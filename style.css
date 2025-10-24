@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.slideshow-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 600%; /* Lebar kontainer untuk 6 gambar */
+    height: 100%;
+    animation: slide_background 12s infinite; /* Durasi 12 detik, 2 detik per slide */
+}
+
+.slideshow-container .slide {
+    width: 16.666%; /* Lebar setiap slide (100% / 6) */
+    height: 100%;
+    float: left;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.slideshow-container .slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+}
+
+/* --- ANIMASI SLIDING YANG DIPERBAIKI --- */
+@keyframes slide_background {
+    0%, 15% { transform: translateX(0%); }
+    20%, 35% { transform: translateX(-16.666%); }
+    40%, 55% { transform: translateX(-33.332%); }
+    60%, 75% { transform: translateX(-49.998%); }
+    80%, 95% { transform: translateX(-66.664%); }
+    100% { transform: translateX(-83.33%); }
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+input[type="text"], input[type="password"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ff9933;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff6600;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #ff9933;
+}
+
+.error {
+    color: red;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    border: 2px solid #ff6600; /* garis oren */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: #ff6600; /* judul oren */
+    margin-bottom: 25px;
+    font-size: 1.4rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: normal;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.form-group input[type="radio"] {
+    accent-color: #ff6600; /* warna radio */
+    transform: scale(1.2);
+}
+
+.form-group label:hover {
+    background-color: #fff7f2; /* hover oranye muda */
+    border-color: #ff6600;
+}
+
+.submit-btn {
+    background-color: #ff6600;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 10px;
+    width: 100%;
+    display: block;
+}
+
+.submit-btn:hover {
+    background-color: #e65c00;
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.back-link {
+    display: block;
+    margin-top: 15px;
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

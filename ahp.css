@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    color: #ff6600;
+    margin-bottom: 25px;
+}
+
+.menu-options a {
+    display: block;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: orange;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.menu-options a:hover {
+    background-color: #ffa550;
+}
+
+th, td {
+    border: 1px solid #ff9933;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #fff3e0;
+}
+
+tr:nth-child(even) {
+    background-color: #ffe0b2;
+}
+
+input[type="submit"], button {
+    padding: 10px 20px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #e65c00;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s
+}
+
+.back-button:hover {
+    background-color: #c82333;
+}

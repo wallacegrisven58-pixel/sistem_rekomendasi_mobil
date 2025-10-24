@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #fff;
+    border-bottom: 3px solid #ff6600;
+}
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #ff6600;
+}
+.header a {
+    text-decoration: none;
+    background-color: #ff6600;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.main-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    gap: 40px;
+}
+.car-list-section {
+    flex: 2;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.car-list-section h2, .method-section h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 15px;
+    color: #333;
+}
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+.car-card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.car-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.car-card p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+.method-section {
+    flex: 1;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.method-section h2 {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 15px;
+    color: #333;
+}
+.menu-options a {
+    display: block;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+}
+
+/* Gaya tombol SAW */
+.saw-link {
+    background-color: #5cb85c;
+}
+.saw-link:hover {
+    background-color: #4cae4c;
+}
+
+/* Gaya tombol WP */
+.wp-link {
+    background-color: #4285f4;
+}
+.wp-link:hover {
+    background-color: #357ae8;
+}
+
+/* Gaya tombol AHP */
+.ahp-link {
+    background-color: #f4b400;
+}
+.ahp-link:hover {
+    background-color: #e6a800;
+}
+
+/* Gaya tombol Kombinasi AHP + WP */
+.komb-wp-link {
+    background-color: #a042f4;
+}
+.komb-wp-link:hover {
+    background-color: #8c31e8;
+}
+
+/* Gaya tombol Kombinasi AHP + SAW */
+.komb-saw-link {
+    background-color: #f45a00;
+}
+.komb-saw-link:hover {
+    background-color: #e65100;
+}
